@@ -1,0 +1,208 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color-scheme: dark;
+  }
+  
+  html, body {
+    background-color: #020617 !important;
+    color: #F8FAFC;
+    font-family: 'Inter', sans-serif;
+  }
+}
+
+/* Override input autofill browser behaviors (§6) */
+input:-webkit-autofill,
+input:-webkit-autofill:hover, 
+input:-webkit-autofill:focus, 
+input:-webkit-autofill:active {
+  -webkit-box-shadow: 0 0 0 30px #0b1220 inset !important;
+  -webkit-text-fill-color: #F8FAFC !important;
+}
+
+/* Glassmorphism Utilities */
+.glass-panel {
+  background: rgba(11, 18, 32, 0.75);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.glass-nav {
+  background: rgba(2, 6, 23, 0.8) !important;
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.glass-card {
+  background: rgba(15, 23, 42, 0.6);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 18px;
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.glass-card:hover {
+  background: rgba(30, 41, 59, 0.7);
+  border-color: rgba(139, 92, 246, 0.3);
+  box-shadow: 0 12px 30px -10px rgba(139, 92, 246, 0.15);
+  transform: translateY(-2px);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #020617;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1E293B;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #334155;
+}
+
+/* Gradient text */
+.text-gradient {
+  background: linear-gradient(135deg, #3B82F6 0%, #2563EB 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* ========================================================
+   THEME STYLES - TWO DISTINCT PRODUCT IDENTITIES (§3, §5)
+   ======================================================== */
+
+/* Founder: Premium Dark Slate with Blue/Purple Accents */
+.theme-founder {
+  background-color: #0b1220 !important;
+  color: #F8FAFC !important;
+}
+
+.theme-founder h1,
+.theme-founder h2,
+.theme-founder h3,
+.theme-founder h4,
+.theme-founder h5,
+.theme-founder h6 {
+  color: #FFFFFF !important;
+}
+
+.theme-founder p,
+.theme-founder span,
+.theme-founder li,
+.theme-founder label {
+  color: #CBD5E1 !important;
+}
+
+.theme-founder .founder-panel {
+  background: #151D30 !important;
+  color: #F8FAFC !important;
+  border: 1px solid rgba(255, 255, 255, 0.08) !important;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.2) !important;
+  border-radius: 16px !important;
+}
+
+/* CSS overrides for hardcoded elements inside founder dashboard */
+.theme-founder .bg-white {
+  background-color: #151D30 !important;
+}
+.theme-founder .bg-\[\#F8FAFC\] {
+  background-color: #0b1220 !important;
+}
+.theme-founder .border-\[\#E2E8F0\] {
+  border-color: rgba(255, 255, 255, 0.08) !important;
+}
+.theme-founder .text-\[\#0F172A\] {
+  color: #FFFFFF !important;
+}
+.theme-founder .text-\[\#334155\] {
+  color: #CBD5E1 !important;
+}
+.theme-founder .border-t-\[\#E2E8F0\] {
+  border-top-color: rgba(255, 255, 255, 0.08) !important;
+}
+
+.theme-founder .card-inner {
+  background: #151D30 !important;
+  border-color: rgba(255, 255, 255, 0.08) !important;
+}
+
+.theme-founder .text-primary-accent {
+  color: #3B82F6 !important;
+}
+
+.theme-founder .bg-primary-accent {
+  background-color: #3B82F6 !important;
+}
+
+.theme-founder .border-primary-accent {
+  border-color: #3B82F6 !important;
+}
+
+.theme-founder .text-success-accent {
+  color: #10B981 !important;
+}
+
+.theme-founder .text-warning-accent {
+  color: #F59E0B !important;
+}
+
+/* Investor: Dark Premium Financial Theme */
+.theme-investor {
+  background-color: #111827 !important;
+  color: #F9FAFB !important;
+}
+
+.theme-investor h1,
+.theme-investor h2,
+.theme-investor h3,
+.theme-investor h4,
+.theme-investor h5,
+.theme-investor h6 {
+  color: #FFFFFF !important;
+}
+
+.theme-investor p,
+.theme-investor span,
+.theme-investor li,
+.theme-investor label {
+  color: #9CA3AF !important;
+}
+
+.theme-investor .investor-panel {
+  background: #1F2937 !important;
+  color: #F9FAFB !important;
+  border: 1px solid #374151 !important;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.3) !important;
+  border-radius: 12px !important;
+}
+
+.theme-investor .text-primary-accent {
+  color: #10B981 !important;
+}
+
+.theme-investor .bg-primary-accent {
+  background-color: #10B981 !important;
+}
+
+.theme-investor .border-primary-accent {
+  border-color: #10B981 !important;
+}
+
+/* Dot Grid Background utility */
+.dot-grid {
+  background-image: radial-gradient(rgba(255, 255, 255, 0.04) 1px, transparent 1px);
+  background-size: 16px 16px;
+}

@@ -1,0 +1,1664 @@
+{
+  "users": [
+    {
+      "_id": "user_founder_01",
+      "id": "user_founder_01",
+      "name": "Founder 1",
+      "email": "demo.founder1@forgefund.ai",
+      "password": "$2a$10$WDbEGGIwwkCoDVUS2zszNubLurQWlYyxyEp2W8uxINOpfszvXYTvG",
+      "role": "founder",
+      "location": "San Francisco, CA",
+      "verificationStatus": "verified",
+      "onboardingCompleted": true,
+      "createdAt": "2026-08-09T13:49:41.459Z",
+      "_isProxy": true
+    },
+    {
+      "_id": "user_founder_02",
+      "id": "user_founder_02",
+      "name": "Founder 2",
+      "email": "demo.founder2@forgefund.ai",
+      "password": "$2a$10$WDbEGGIwwkCoDVUS2zszNubLurQWlYyxyEp2W8uxINOpfszvXYTvG",
+      "role": "founder",
+      "location": "New York, NY",
+      "verificationStatus": "verified",
+      "onboardingCompleted": true,
+      "createdAt": "2026-08-09T13:49:41.464Z",
+      "_isProxy": true
+    },
+    {
+      "_id": "user_founder_03",
+      "id": "user_founder_03",
+      "name": "Founder 3",
+      "email": "demo.founder3@forgefund.ai",
+      "password": "$2a$10$WDbEGGIwwkCoDVUS2zszNubLurQWlYyxyEp2W8uxINOpfszvXYTvG",
+      "role": "founder",
+      "location": "Boston, MA",
+      "verificationStatus": "verified",
+      "onboardingCompleted": true,
+      "createdAt": "2026-08-09T13:49:41.467Z",
+      "_isProxy": true
+    },
+    {
+      "_id": "user_founder_04",
+      "id": "user_founder_04",
+      "name": "Founder 4",
+      "email": "demo.founder4@forgefund.ai",
+      "password": "$2a$10$WDbEGGIwwkCoDVUS2zszNubLurQWlYyxyEp2W8uxINOpfszvXYTvG",
+      "role": "founder",
+      "location": "Austin, TX",
+      "verificationStatus": "verified",
+      "onboardingCompleted": true,
+      "createdAt": "2026-08-09T13:49:41.470Z",
+      "_isProxy": true
+    },
+    {
+      "_id": "user_founder_05",
+      "id": "user_founder_05",
+      "name": "Founder 5",
+      "email": "demo.founder5@forgefund.ai",
+      "password": "$2a$10$WDbEGGIwwkCoDVUS2zszNubLurQWlYyxyEp2W8uxINOpfszvXYTvG",
+      "role": "founder",
+      "location": "London, UK",
+      "verificationStatus": "verified",
+      "onboardingCompleted": true,
+      "createdAt": "2026-08-09T13:49:41.473Z",
+      "_isProxy": true
+    },
+    {
+      "_id": "user_founder_06",
+      "id": "user_founder_06",
+      "name": "Founder 6",
+      "email": "demo.founder6@forgefund.ai",
+      "password": "$2a$10$WDbEGGIwwkCoDVUS2zszNubLurQWlYyxyEp2W8uxINOpfszvXYTvG",
+      "role": "founder",
+      "location": "Mumbai, India",
+      "verificationStatus": "verified",
+      "onboardingCompleted": true,
+      "createdAt": "2026-08-09T13:49:41.476Z",
+      "_isProxy": true
+    },
+    {
+      "_id": "user_founder_07",
+      "id": "user_founder_07",
+      "name": "Founder 7",
+      "email": "demo.founder7@forgefund.ai",
+      "password": "$2a$10$WDbEGGIwwkCoDVUS2zszNubLurQWlYyxyEp2W8uxINOpfszvXYTvG",
+      "role": "founder",
+      "location": "Singapore",
+      "verificationStatus": "verified",
+      "onboardingCompleted": true,
+      "createdAt": "2026-08-09T13:49:41.480Z",
+      "_isProxy": true
+    },
+    {
+      "_id": "user_founder_08",
+      "id": "user_founder_08",
+      "name": "Founder 8",
+      "email": "demo.founder8@forgefund.ai",
+      "password": "$2a$10$WDbEGGIwwkCoDVUS2zszNubLurQWlYyxyEp2W8uxINOpfszvXYTvG",
+      "role": "founder",
+      "location": "Berlin, Germany",
+      "verificationStatus": "verified",
+      "onboardingCompleted": true,
+      "createdAt": "2026-08-09T13:49:41.484Z",
+      "_isProxy": true
+    },
+    {
+      "_id": "user_founder_09",
+      "id": "user_founder_09",
+      "name": "Founder 9",
+      "email": "demo.founder9@forgefund.ai",
+      "password": "$2a$10$WDbEGGIwwkCoDVUS2zszNubLurQWlYyxyEp2W8uxINOpfszvXYTvG",
+      "role": "founder",
+      "location": "Toronto, Canada",
+      "verificationStatus": "verified",
+      "onboardingCompleted": true,
+      "createdAt": "2026-08-09T13:49:41.487Z",
+      "_isProxy": true
+    },
+    {
+      "_id": "user_founder_010",
+      "id": "user_founder_010",
+      "name": "Founder 10",
+      "email": "demo.founder10@forgefund.ai",
+      "password": "$2a$10$WDbEGGIwwkCoDVUS2zszNubLurQWlYyxyEp2W8uxINOpfszvXYTvG",
+      "role": "founder",
+      "location": "Tokyo, Japan",
+      "verificationStatus": "verified",
+      "onboardingCompleted": true,
+      "createdAt": "2026-08-09T13:49:41.491Z",
+      "_isProxy": true
+    },
+    {
+      "_id": "user_investor_01",
+      "id": "user_investor_01",
+      "name": "Investor 1",
+      "email": "demo.investor1@forgefund.ai",
+      "password": "$2a$10$WDbEGGIwwkCoDVUS2zszNubLurQWlYyxyEp2W8uxINOpfszvXYTvG",
+      "role": "investor",
+      "location": "Austin, TX",
+      "verificationStatus": "verified",
+      "onboardingCompleted": true,
+      "createdAt": "2026-08-09T13:49:41.495Z",
+      "_isProxy": true
+    },
+    {
+      "_id": "user_investor_02",
+      "id": "user_investor_02",
+      "name": "Investor 2",
+      "email": "demo.investor2@forgefund.ai",
+      "password": "$2a$10$WDbEGGIwwkCoDVUS2zszNubLurQWlYyxyEp2W8uxINOpfszvXYTvG",
+      "role": "investor",
+      "location": "London, UK",
+      "verificationStatus": "verified",
+      "onboardingCompleted": true,
+      "createdAt": "2026-08-09T13:49:41.500Z",
+      "_isProxy": true
+    },
+    {
+      "_id": "user_investor_03",
+      "id": "user_investor_03",
+      "name": "Investor 3",
+      "email": "demo.investor3@forgefund.ai",
+      "password": "$2a$10$WDbEGGIwwkCoDVUS2zszNubLurQWlYyxyEp2W8uxINOpfszvXYTvG",
+      "role": "investor",
+      "location": "Mumbai, India",
+      "verificationStatus": "verified",
+      "onboardingCompleted": true,
+      "createdAt": "2026-08-09T13:49:41.504Z",
+      "_isProxy": true
+    },
+    {
+      "_id": "user_investor_04",
+      "id": "user_investor_04",
+      "name": "Investor 4",
+      "email": "demo.investor4@forgefund.ai",
+      "password": "$2a$10$WDbEGGIwwkCoDVUS2zszNubLurQWlYyxyEp2W8uxINOpfszvXYTvG",
+      "role": "investor",
+      "location": "Singapore",
+      "verificationStatus": "verified",
+      "onboardingCompleted": true,
+      "createdAt": "2026-08-09T13:49:41.508Z",
+      "_isProxy": true
+    },
+    {
+      "_id": "user_investor_05",
+      "id": "user_investor_05",
+      "name": "Investor 5",
+      "email": "demo.investor5@forgefund.ai",
+      "password": "$2a$10$WDbEGGIwwkCoDVUS2zszNubLurQWlYyxyEp2W8uxINOpfszvXYTvG",
+      "role": "investor",
+      "location": "Berlin, Germany",
+      "verificationStatus": "verified",
+      "onboardingCompleted": true,
+      "createdAt": "2026-08-09T13:49:41.512Z",
+      "_isProxy": true
+    },
+    {
+      "_id": "user_investor_06",
+      "id": "user_investor_06",
+      "name": "Investor 6",
+      "email": "demo.investor6@forgefund.ai",
+      "password": "$2a$10$WDbEGGIwwkCoDVUS2zszNubLurQWlYyxyEp2W8uxINOpfszvXYTvG",
+      "role": "investor",
+      "location": "Toronto, Canada",
+      "verificationStatus": "verified",
+      "onboardingCompleted": true,
+      "createdAt": "2026-08-09T13:49:41.517Z",
+      "_isProxy": true
+    },
+    {
+      "_id": "user_investor_07",
+      "id": "user_investor_07",
+      "name": "Investor 7",
+      "email": "demo.investor7@forgefund.ai",
+      "password": "$2a$10$WDbEGGIwwkCoDVUS2zszNubLurQWlYyxyEp2W8uxINOpfszvXYTvG",
+      "role": "investor",
+      "location": "Tokyo, Japan",
+      "verificationStatus": "verified",
+      "onboardingCompleted": true,
+      "createdAt": "2026-08-09T13:49:41.521Z",
+      "_isProxy": true
+    },
+    {
+      "_id": "user_investor_08",
+      "id": "user_investor_08",
+      "name": "Investor 8",
+      "email": "demo.investor8@forgefund.ai",
+      "password": "$2a$10$WDbEGGIwwkCoDVUS2zszNubLurQWlYyxyEp2W8uxINOpfszvXYTvG",
+      "role": "investor",
+      "location": "San Francisco, CA",
+      "verificationStatus": "verified",
+      "onboardingCompleted": true,
+      "createdAt": "2026-08-09T13:49:41.525Z",
+      "_isProxy": true
+    },
+    {
+      "_id": "user_investor_09",
+      "id": "user_investor_09",
+      "name": "Investor 9",
+      "email": "demo.investor9@forgefund.ai",
+      "password": "$2a$10$WDbEGGIwwkCoDVUS2zszNubLurQWlYyxyEp2W8uxINOpfszvXYTvG",
+      "role": "investor",
+      "location": "New York, NY",
+      "verificationStatus": "verified",
+      "onboardingCompleted": true,
+      "createdAt": "2026-08-09T13:49:41.529Z",
+      "_isProxy": true
+    },
+    {
+      "_id": "user_investor_010",
+      "id": "user_investor_010",
+      "name": "Investor 10",
+      "email": "demo.investor10@forgefund.ai",
+      "password": "$2a$10$WDbEGGIwwkCoDVUS2zszNubLurQWlYyxyEp2W8uxINOpfszvXYTvG",
+      "role": "investor",
+      "location": "Boston, MA",
+      "verificationStatus": "verified",
+      "onboardingCompleted": true,
+      "createdAt": "2026-08-09T13:49:41.533Z",
+      "_isProxy": true
+    }
+  ],
+  "startupProfiles": [
+    {
+      "_id": "startup_profile_01",
+      "id": "startup_profile_01",
+      "founderId": "user_founder_01",
+      "name": "MedTech Innovations",
+      "logo": "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=120",
+      "tagline": "Leading edge solutions in MedTech",
+      "problemStatement": "Legacy platforms face high transaction limits, compute delays, or inefficiency in MedTech.",
+      "solution": "AI-optimized real-time automation frameworks specialized for MedTech.",
+      "industry": "MedTech",
+      "techStack": [
+        "React",
+        "Node.js",
+        "PyTorch",
+        "AWS"
+      ],
+      "stage": "MVP",
+      "fundingRequired": 500000,
+      "currency": "USD",
+      "revenueModel": "Annual subscription licensing model.",
+      "businessModel": "B2B Enterprise",
+      "targetMarket": "Enterprise clients across global MedTech centers.",
+      "marketSize": "$15 Billion Addressable TAM",
+      "achievements": [
+        "Completed alpha pilot integration test.",
+        "Obtained initial LOI clearance."
+      ],
+      "teamMembers": [
+        {
+          "name": "Founder 1 CEO",
+          "role": "Co-Founder & CEO",
+          "linkedin": "https://linkedin.com",
+          "_isProxy": true
+        },
+        {
+          "name": "Dr. Marcus CMO",
+          "role": "Partner & CTO",
+          "linkedin": "https://linkedin.com",
+          "_isProxy": true
+        }
+      ],
+      "website": "https://medtechinnovations.ai",
+      "privacy": "Public",
+      "status": "Looking for Funding",
+      "fundingReadiness": 70,
+      "createdAt": "2026-08-09T13:49:41.462Z",
+      "_isProxy": true
+    },
+    {
+      "_id": "startup_profile_02",
+      "id": "startup_profile_02",
+      "founderId": "user_founder_02",
+      "name": "FinTech Innovations",
+      "logo": "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=120",
+      "tagline": "Leading edge solutions in FinTech",
+      "problemStatement": "Legacy platforms face high transaction limits, compute delays, or inefficiency in FinTech.",
+      "solution": "AI-optimized real-time automation frameworks specialized for FinTech.",
+      "industry": "FinTech",
+      "techStack": [
+        "React",
+        "Node.js",
+        "PyTorch",
+        "AWS"
+      ],
+      "stage": "Revenue",
+      "fundingRequired": 600000,
+      "currency": "USD",
+      "revenueModel": "Annual subscription licensing model.",
+      "businessModel": "B2B Enterprise",
+      "targetMarket": "Enterprise clients across global FinTech centers.",
+      "marketSize": "$15 Billion Addressable TAM",
+      "achievements": [
+        "Completed alpha pilot integration test.",
+        "Obtained initial LOI clearance."
+      ],
+      "teamMembers": [
+        {
+          "name": "Founder 2 CEO",
+          "role": "Co-Founder & CEO",
+          "linkedin": "https://linkedin.com",
+          "_isProxy": true
+        },
+        {
+          "name": "Dr. Marcus CMO",
+          "role": "Partner & CTO",
+          "linkedin": "https://linkedin.com",
+          "_isProxy": true
+        }
+      ],
+      "website": "https://fintechinnovations.ai",
+      "privacy": "Public",
+      "status": "Looking for Funding",
+      "fundingReadiness": 72,
+      "createdAt": "2026-08-09T13:49:41.465Z",
+      "_isProxy": true
+    },
+    {
+      "_id": "startup_profile_03",
+      "id": "startup_profile_03",
+      "founderId": "user_founder_03",
+      "name": "CleanTech Innovations",
+      "logo": "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=120",
+      "tagline": "Leading edge solutions in CleanTech",
+      "problemStatement": "Legacy platforms face high transaction limits, compute delays, or inefficiency in CleanTech.",
+      "solution": "AI-optimized real-time automation frameworks specialized for CleanTech.",
+      "industry": "CleanTech",
+      "techStack": [
+        "React",
+        "Node.js",
+        "PyTorch",
+        "AWS"
+      ],
+      "stage": "MVP",
+      "fundingRequired": 700000,
+      "currency": "USD",
+      "revenueModel": "Annual subscription licensing model.",
+      "businessModel": "B2B Enterprise",
+      "targetMarket": "Enterprise clients across global CleanTech centers.",
+      "marketSize": "$15 Billion Addressable TAM",
+      "achievements": [
+        "Completed alpha pilot integration test.",
+        "Obtained initial LOI clearance."
+      ],
+      "teamMembers": [
+        {
+          "name": "Founder 3 CEO",
+          "role": "Co-Founder & CEO",
+          "linkedin": "https://linkedin.com",
+          "_isProxy": true
+        },
+        {
+          "name": "Dr. Marcus CMO",
+          "role": "Partner & CTO",
+          "linkedin": "https://linkedin.com",
+          "_isProxy": true
+        }
+      ],
+      "website": "https://cleantechinnovations.ai",
+      "privacy": "Public",
+      "status": "Looking for Funding",
+      "fundingReadiness": 74,
+      "createdAt": "2026-08-09T13:49:41.469Z",
+      "_isProxy": true
+    },
+    {
+      "_id": "startup_profile_04",
+      "id": "startup_profile_04",
+      "founderId": "user_founder_04",
+      "name": "Cybersecurity Innovations",
+      "logo": "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=120",
+      "tagline": "Leading edge solutions in Cybersecurity",
+      "problemStatement": "Legacy platforms face high transaction limits, compute delays, or inefficiency in Cybersecurity.",
+      "solution": "AI-optimized real-time automation frameworks specialized for Cybersecurity.",
+      "industry": "Cybersecurity",
+      "techStack": [
+        "React",
+        "Node.js",
+        "PyTorch",
+        "AWS"
+      ],
+      "stage": "Revenue",
+      "fundingRequired": 800000,
+      "currency": "USD",
+      "revenueModel": "Annual subscription licensing model.",
+      "businessModel": "B2B Enterprise",
+      "targetMarket": "Enterprise clients across global Cybersecurity centers.",
+      "marketSize": "$15 Billion Addressable TAM",
+      "achievements": [
+        "Completed alpha pilot integration test.",
+        "Obtained initial LOI clearance."
+      ],
+      "teamMembers": [
+        {
+          "name": "Founder 4 CEO",
+          "role": "Co-Founder & CEO",
+          "linkedin": "https://linkedin.com",
+          "_isProxy": true
+        },
+        {
+          "name": "Dr. Marcus CMO",
+          "role": "Partner & CTO",
+          "linkedin": "https://linkedin.com",
+          "_isProxy": true
+        }
+      ],
+      "website": "https://cybersecurityinnovations.ai",
+      "privacy": "Public",
+      "status": "Looking for Funding",
+      "fundingReadiness": 76,
+      "createdAt": "2026-08-09T13:49:41.472Z",
+      "_isProxy": true
+    },
+    {
+      "_id": "startup_profile_05",
+      "id": "startup_profile_05",
+      "founderId": "user_founder_05",
+      "name": "EdTech Innovations",
+      "logo": "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=120",
+      "tagline": "Leading edge solutions in EdTech",
+      "problemStatement": "Legacy platforms face high transaction limits, compute delays, or inefficiency in EdTech.",
+      "solution": "AI-optimized real-time automation frameworks specialized for EdTech.",
+      "industry": "EdTech",
+      "techStack": [
+        "React",
+        "Node.js",
+        "PyTorch",
+        "AWS"
+      ],
+      "stage": "MVP",
+      "fundingRequired": 900000,
+      "currency": "USD",
+      "revenueModel": "Annual subscription licensing model.",
+      "businessModel": "B2B Enterprise",
+      "targetMarket": "Enterprise clients across global EdTech centers.",
+      "marketSize": "$15 Billion Addressable TAM",
+      "achievements": [
+        "Completed alpha pilot integration test.",
+        "Obtained initial LOI clearance."
+      ],
+      "teamMembers": [
+        {
+          "name": "Founder 5 CEO",
+          "role": "Co-Founder & CEO",
+          "linkedin": "https://linkedin.com",
+          "_isProxy": true
+        },
+        {
+          "name": "Dr. Marcus CMO",
+          "role": "Partner & CTO",
+          "linkedin": "https://linkedin.com",
+          "_isProxy": true
+        }
+      ],
+      "website": "https://edtechinnovations.ai",
+      "privacy": "Public",
+      "status": "Looking for Funding",
+      "fundingReadiness": 78,
+      "createdAt": "2026-08-09T13:49:41.475Z",
+      "_isProxy": true
+    },
+    {
+      "_id": "startup_profile_06",
+      "id": "startup_profile_06",
+      "founderId": "user_founder_06",
+      "name": "AI/ML Innovations",
+      "logo": "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=120",
+      "tagline": "Leading edge solutions in AI/ML",
+      "problemStatement": "Legacy platforms face high transaction limits, compute delays, or inefficiency in AI/ML.",
+      "solution": "AI-optimized real-time automation frameworks specialized for AI/ML.",
+      "industry": "AI/ML",
+      "techStack": [
+        "React",
+        "Node.js",
+        "PyTorch",
+        "AWS"
+      ],
+      "stage": "Revenue",
+      "fundingRequired": 1000000,
+      "currency": "USD",
+      "revenueModel": "Annual subscription licensing model.",
+      "businessModel": "B2B Enterprise",
+      "targetMarket": "Enterprise clients across global AI/ML centers.",
+      "marketSize": "$15 Billion Addressable TAM",
+      "achievements": [
+        "Completed alpha pilot integration test.",
+        "Obtained initial LOI clearance."
+      ],
+      "teamMembers": [
+        {
+          "name": "Founder 6 CEO",
+          "role": "Co-Founder & CEO",
+          "linkedin": "https://linkedin.com",
+          "_isProxy": true
+        },
+        {
+          "name": "Dr. Marcus CMO",
+          "role": "Partner & CTO",
+          "linkedin": "https://linkedin.com",
+          "_isProxy": true
+        }
+      ],
+      "website": "https://ai/mlinnovations.ai",
+      "privacy": "Public",
+      "status": "Looking for Funding",
+      "fundingReadiness": 80,
+      "createdAt": "2026-08-09T13:49:41.478Z",
+      "_isProxy": true
+    },
+    {
+      "_id": "startup_profile_07",
+      "id": "startup_profile_07",
+      "founderId": "user_founder_07",
+      "name": "SaaS Innovations",
+      "logo": "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=120",
+      "tagline": "Leading edge solutions in SaaS",
+      "problemStatement": "Legacy platforms face high transaction limits, compute delays, or inefficiency in SaaS.",
+      "solution": "AI-optimized real-time automation frameworks specialized for SaaS.",
+      "industry": "SaaS",
+      "techStack": [
+        "React",
+        "Node.js",
+        "PyTorch",
+        "AWS"
+      ],
+      "stage": "MVP",
+      "fundingRequired": 1100000,
+      "currency": "USD",
+      "revenueModel": "Annual subscription licensing model.",
+      "businessModel": "B2B Enterprise",
+      "targetMarket": "Enterprise clients across global SaaS centers.",
+      "marketSize": "$15 Billion Addressable TAM",
+      "achievements": [
+        "Completed alpha pilot integration test.",
+        "Obtained initial LOI clearance."
+      ],
+      "teamMembers": [
+        {
+          "name": "Founder 7 CEO",
+          "role": "Co-Founder & CEO",
+          "linkedin": "https://linkedin.com",
+          "_isProxy": true
+        },
+        {
+          "name": "Dr. Marcus CMO",
+          "role": "Partner & CTO",
+          "linkedin": "https://linkedin.com",
+          "_isProxy": true
+        }
+      ],
+      "website": "https://saasinnovations.ai",
+      "privacy": "Public",
+      "status": "Looking for Funding",
+      "fundingReadiness": 82,
+      "createdAt": "2026-08-09T13:49:41.481Z",
+      "_isProxy": true
+    },
+    {
+      "_id": "startup_profile_08",
+      "id": "startup_profile_08",
+      "founderId": "user_founder_08",
+      "name": "ECommerce Innovations",
+      "logo": "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=120",
+      "tagline": "Leading edge solutions in ECommerce",
+      "problemStatement": "Legacy platforms face high transaction limits, compute delays, or inefficiency in ECommerce.",
+      "solution": "AI-optimized real-time automation frameworks specialized for ECommerce.",
+      "industry": "ECommerce",
+      "techStack": [
+        "React",
+        "Node.js",
+        "PyTorch",
+        "AWS"
+      ],
+      "stage": "Revenue",
+      "fundingRequired": 1200000,
+      "currency": "USD",
+      "revenueModel": "Annual subscription licensing model.",
+      "businessModel": "B2B Enterprise",
+      "targetMarket": "Enterprise clients across global ECommerce centers.",
+      "marketSize": "$15 Billion Addressable TAM",
+      "achievements": [
+        "Completed alpha pilot integration test.",
+        "Obtained initial LOI clearance."
+      ],
+      "teamMembers": [
+        {
+          "name": "Founder 8 CEO",
+          "role": "Co-Founder & CEO",
+          "linkedin": "https://linkedin.com",
+          "_isProxy": true
+        },
+        {
+          "name": "Dr. Marcus CMO",
+          "role": "Partner & CTO",
+          "linkedin": "https://linkedin.com",
+          "_isProxy": true
+        }
+      ],
+      "website": "https://ecommerceinnovations.ai",
+      "privacy": "Public",
+      "status": "Looking for Funding",
+      "fundingReadiness": 84,
+      "createdAt": "2026-08-09T13:49:41.485Z",
+      "_isProxy": true
+    },
+    {
+      "_id": "startup_profile_09",
+      "id": "startup_profile_09",
+      "founderId": "user_founder_09",
+      "name": "PropTech Innovations",
+      "logo": "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=120",
+      "tagline": "Leading edge solutions in PropTech",
+      "problemStatement": "Legacy platforms face high transaction limits, compute delays, or inefficiency in PropTech.",
+      "solution": "AI-optimized real-time automation frameworks specialized for PropTech.",
+      "industry": "PropTech",
+      "techStack": [
+        "React",
+        "Node.js",
+        "PyTorch",
+        "AWS"
+      ],
+      "stage": "MVP",
+      "fundingRequired": 1300000,
+      "currency": "USD",
+      "revenueModel": "Annual subscription licensing model.",
+      "businessModel": "B2B Enterprise",
+      "targetMarket": "Enterprise clients across global PropTech centers.",
+      "marketSize": "$15 Billion Addressable TAM",
+      "achievements": [
+        "Completed alpha pilot integration test.",
+        "Obtained initial LOI clearance."
+      ],
+      "teamMembers": [
+        {
+          "name": "Founder 9 CEO",
+          "role": "Co-Founder & CEO",
+          "linkedin": "https://linkedin.com",
+          "_isProxy": true
+        },
+        {
+          "name": "Dr. Marcus CMO",
+          "role": "Partner & CTO",
+          "linkedin": "https://linkedin.com",
+          "_isProxy": true
+        }
+      ],
+      "website": "https://proptechinnovations.ai",
+      "privacy": "Public",
+      "status": "Looking for Funding",
+      "fundingReadiness": 86,
+      "createdAt": "2026-08-09T13:49:41.489Z",
+      "_isProxy": true
+    },
+    {
+      "_id": "startup_profile_010",
+      "id": "startup_profile_010",
+      "founderId": "user_founder_010",
+      "name": "BioTech Innovations",
+      "logo": "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=120",
+      "tagline": "Leading edge solutions in BioTech",
+      "problemStatement": "Legacy platforms face high transaction limits, compute delays, or inefficiency in BioTech.",
+      "solution": "AI-optimized real-time automation frameworks specialized for BioTech.",
+      "industry": "BioTech",
+      "techStack": [
+        "React",
+        "Node.js",
+        "PyTorch",
+        "AWS"
+      ],
+      "stage": "Revenue",
+      "fundingRequired": 1400000,
+      "currency": "USD",
+      "revenueModel": "Annual subscription licensing model.",
+      "businessModel": "B2B Enterprise",
+      "targetMarket": "Enterprise clients across global BioTech centers.",
+      "marketSize": "$15 Billion Addressable TAM",
+      "achievements": [
+        "Completed alpha pilot integration test.",
+        "Obtained initial LOI clearance."
+      ],
+      "teamMembers": [
+        {
+          "name": "Founder 10 CEO",
+          "role": "Co-Founder & CEO",
+          "linkedin": "https://linkedin.com",
+          "_isProxy": true
+        },
+        {
+          "name": "Dr. Marcus CMO",
+          "role": "Partner & CTO",
+          "linkedin": "https://linkedin.com",
+          "_isProxy": true
+        }
+      ],
+      "website": "https://biotechinnovations.ai",
+      "privacy": "Public",
+      "status": "Looking for Funding",
+      "fundingReadiness": 88,
+      "createdAt": "2026-08-09T13:49:41.493Z",
+      "_isProxy": true
+    }
+  ],
+  "investorProfiles": [
+    {
+      "_id": "investor_profile_01",
+      "id": "investor_profile_01",
+      "userId": "user_investor_01",
+      "name": "Investor 1",
+      "organization": "VC Fund 1",
+      "investorType": "VC",
+      "investmentRange": {
+        "min": 250000,
+        "max": 2000000,
+        "currency": "USD",
+        "_isProxy": true
+      },
+      "preferredIndustries": [
+        "MedTech",
+        "FinTech",
+        "AI/ML"
+      ],
+      "preferredStages": [
+        "Seed",
+        "Early Stage",
+        "Series A"
+      ],
+      "yearsExperience": 8,
+      "numberOfInvestments": 12,
+      "website": "https://vcfund1.vc",
+      "linkedin": "https://linkedin.com",
+      "companyDescription": "Leading seed investment funds focused on growth operations.",
+      "verificationBadge": true,
+      "createdAt": "2026-08-09T13:49:41.497Z",
+      "_isProxy": true
+    },
+    {
+      "_id": "investor_profile_02",
+      "id": "investor_profile_02",
+      "userId": "user_investor_02",
+      "name": "Investor 2",
+      "organization": "VC Fund 2",
+      "investorType": "VC",
+      "investmentRange": {
+        "min": 250000,
+        "max": 2000000,
+        "currency": "USD",
+        "_isProxy": true
+      },
+      "preferredIndustries": [
+        "FinTech",
+        "CleanTech",
+        "AI/ML"
+      ],
+      "preferredStages": [
+        "Seed",
+        "Early Stage",
+        "Series A"
+      ],
+      "yearsExperience": 9,
+      "numberOfInvestments": 15,
+      "website": "https://vcfund2.vc",
+      "linkedin": "https://linkedin.com",
+      "companyDescription": "Leading seed investment funds focused on growth operations.",
+      "verificationBadge": true,
+      "createdAt": "2026-08-09T13:49:41.502Z",
+      "_isProxy": true
+    },
+    {
+      "_id": "investor_profile_03",
+      "id": "investor_profile_03",
+      "userId": "user_investor_03",
+      "name": "Investor 3",
+      "organization": "VC Fund 3",
+      "investorType": "VC",
+      "investmentRange": {
+        "min": 250000,
+        "max": 2000000,
+        "currency": "USD",
+        "_isProxy": true
+      },
+      "preferredIndustries": [
+        "CleanTech",
+        "Cybersecurity",
+        "AI/ML"
+      ],
+      "preferredStages": [
+        "Seed",
+        "Early Stage",
+        "Series A"
+      ],
+      "yearsExperience": 10,
+      "numberOfInvestments": 18,
+      "website": "https://vcfund3.vc",
+      "linkedin": "https://linkedin.com",
+      "companyDescription": "Leading seed investment funds focused on growth operations.",
+      "verificationBadge": true,
+      "createdAt": "2026-08-09T13:49:41.506Z",
+      "_isProxy": true
+    },
+    {
+      "_id": "investor_profile_04",
+      "id": "investor_profile_04",
+      "userId": "user_investor_04",
+      "name": "Investor 4",
+      "organization": "VC Fund 4",
+      "investorType": "VC",
+      "investmentRange": {
+        "min": 250000,
+        "max": 2000000,
+        "currency": "USD",
+        "_isProxy": true
+      },
+      "preferredIndustries": [
+        "Cybersecurity",
+        "EdTech",
+        "AI/ML"
+      ],
+      "preferredStages": [
+        "Seed",
+        "Early Stage",
+        "Series A"
+      ],
+      "yearsExperience": 11,
+      "numberOfInvestments": 21,
+      "website": "https://vcfund4.vc",
+      "linkedin": "https://linkedin.com",
+      "companyDescription": "Leading seed investment funds focused on growth operations.",
+      "verificationBadge": true,
+      "createdAt": "2026-08-09T13:49:41.510Z",
+      "_isProxy": true
+    },
+    {
+      "_id": "investor_profile_05",
+      "id": "investor_profile_05",
+      "userId": "user_investor_05",
+      "name": "Investor 5",
+      "organization": "VC Fund 5",
+      "investorType": "VC",
+      "investmentRange": {
+        "min": 250000,
+        "max": 2000000,
+        "currency": "USD",
+        "_isProxy": true
+      },
+      "preferredIndustries": [
+        "EdTech",
+        "AI/ML",
+        "AI/ML"
+      ],
+      "preferredStages": [
+        "Seed",
+        "Early Stage",
+        "Series A"
+      ],
+      "yearsExperience": 12,
+      "numberOfInvestments": 24,
+      "website": "https://vcfund5.vc",
+      "linkedin": "https://linkedin.com",
+      "companyDescription": "Leading seed investment funds focused on growth operations.",
+      "verificationBadge": true,
+      "createdAt": "2026-08-09T13:49:41.515Z",
+      "_isProxy": true
+    },
+    {
+      "_id": "investor_profile_06",
+      "id": "investor_profile_06",
+      "userId": "user_investor_06",
+      "name": "Investor 6",
+      "organization": "VC Fund 6",
+      "investorType": "VC",
+      "investmentRange": {
+        "min": 250000,
+        "max": 2000000,
+        "currency": "USD",
+        "_isProxy": true
+      },
+      "preferredIndustries": [
+        "AI/ML",
+        "SaaS",
+        "AI/ML"
+      ],
+      "preferredStages": [
+        "Seed",
+        "Early Stage",
+        "Series A"
+      ],
+      "yearsExperience": 13,
+      "numberOfInvestments": 27,
+      "website": "https://vcfund6.vc",
+      "linkedin": "https://linkedin.com",
+      "companyDescription": "Leading seed investment funds focused on growth operations.",
+      "verificationBadge": true,
+      "createdAt": "2026-08-09T13:49:41.519Z",
+      "_isProxy": true
+    },
+    {
+      "_id": "investor_profile_07",
+      "id": "investor_profile_07",
+      "userId": "user_investor_07",
+      "name": "Investor 7",
+      "organization": "VC Fund 7",
+      "investorType": "VC",
+      "investmentRange": {
+        "min": 250000,
+        "max": 2000000,
+        "currency": "USD",
+        "_isProxy": true
+      },
+      "preferredIndustries": [
+        "SaaS",
+        "ECommerce",
+        "AI/ML"
+      ],
+      "preferredStages": [
+        "Seed",
+        "Early Stage",
+        "Series A"
+      ],
+      "yearsExperience": 14,
+      "numberOfInvestments": 30,
+      "website": "https://vcfund7.vc",
+      "linkedin": "https://linkedin.com",
+      "companyDescription": "Leading seed investment funds focused on growth operations.",
+      "verificationBadge": true,
+      "createdAt": "2026-08-09T13:49:41.523Z",
+      "_isProxy": true
+    },
+    {
+      "_id": "investor_profile_08",
+      "id": "investor_profile_08",
+      "userId": "user_investor_08",
+      "name": "Investor 8",
+      "organization": "VC Fund 8",
+      "investorType": "VC",
+      "investmentRange": {
+        "min": 250000,
+        "max": 2000000,
+        "currency": "USD",
+        "_isProxy": true
+      },
+      "preferredIndustries": [
+        "ECommerce",
+        "PropTech",
+        "AI/ML"
+      ],
+      "preferredStages": [
+        "Seed",
+        "Early Stage",
+        "Series A"
+      ],
+      "yearsExperience": 15,
+      "numberOfInvestments": 33,
+      "website": "https://vcfund8.vc",
+      "linkedin": "https://linkedin.com",
+      "companyDescription": "Leading seed investment funds focused on growth operations.",
+      "verificationBadge": true,
+      "createdAt": "2026-08-09T13:49:41.527Z",
+      "_isProxy": true
+    },
+    {
+      "_id": "investor_profile_09",
+      "id": "investor_profile_09",
+      "userId": "user_investor_09",
+      "name": "Investor 9",
+      "organization": "VC Fund 9",
+      "investorType": "VC",
+      "investmentRange": {
+        "min": 250000,
+        "max": 2000000,
+        "currency": "USD",
+        "_isProxy": true
+      },
+      "preferredIndustries": [
+        "PropTech",
+        "BioTech",
+        "AI/ML"
+      ],
+      "preferredStages": [
+        "Seed",
+        "Early Stage",
+        "Series A"
+      ],
+      "yearsExperience": 16,
+      "numberOfInvestments": 36,
+      "website": "https://vcfund9.vc",
+      "linkedin": "https://linkedin.com",
+      "companyDescription": "Leading seed investment funds focused on growth operations.",
+      "verificationBadge": true,
+      "createdAt": "2026-08-09T13:49:41.531Z",
+      "_isProxy": true
+    },
+    {
+      "_id": "investor_profile_010",
+      "id": "investor_profile_010",
+      "userId": "user_investor_010",
+      "name": "Investor 10",
+      "organization": "VC Fund 10",
+      "investorType": "VC",
+      "investmentRange": {
+        "min": 250000,
+        "max": 2000000,
+        "currency": "USD",
+        "_isProxy": true
+      },
+      "preferredIndustries": [
+        "BioTech",
+        "MedTech",
+        "AI/ML"
+      ],
+      "preferredStages": [
+        "Seed",
+        "Early Stage",
+        "Series A"
+      ],
+      "yearsExperience": 17,
+      "numberOfInvestments": 39,
+      "website": "https://vcfund10.vc",
+      "linkedin": "https://linkedin.com",
+      "companyDescription": "Leading seed investment funds focused on growth operations.",
+      "verificationBadge": true,
+      "createdAt": "2026-08-09T13:49:41.535Z",
+      "_isProxy": true
+    }
+  ],
+  "investorRequirements": [
+    {
+      "_id": "req_opportunity_01",
+      "id": "req_opportunity_01",
+      "investorId": "investor_profile_01",
+      "investorName": "Investor 1",
+      "organization": "VC Fund 1",
+      "title": "MedTech Scaling Opportunity Fund",
+      "description": "Looking to lead Seed rounds for innovative MedTech startups building high efficiency solutions.",
+      "industry": "MedTech",
+      "budget": {
+        "min": 300000,
+        "max": 1500000,
+        "currency": "USD",
+        "_isProxy": true
+      },
+      "preferredStage": [
+        "MVP",
+        "Revenue"
+      ],
+      "requiredTechnologies": [
+        "React",
+        "Node.js",
+        "Cloud Infrastructure"
+      ],
+      "preferredRegion": "North America & Europe",
+      "deadline": "2026-09-08T13:49:41.538Z",
+      "status": "Published",
+      "createdAt": "2026-08-09T13:49:41.538Z",
+      "_isProxy": true
+    },
+    {
+      "_id": "req_opportunity_02",
+      "id": "req_opportunity_02",
+      "investorId": "investor_profile_02",
+      "investorName": "Investor 2",
+      "organization": "VC Fund 2",
+      "title": "FinTech Scaling Opportunity Fund",
+      "description": "Looking to lead Seed rounds for innovative FinTech startups building high efficiency solutions.",
+      "industry": "FinTech",
+      "budget": {
+        "min": 300000,
+        "max": 1500000,
+        "currency": "USD",
+        "_isProxy": true
+      },
+      "preferredStage": [
+        "MVP",
+        "Revenue"
+      ],
+      "requiredTechnologies": [
+        "React",
+        "Node.js",
+        "Cloud Infrastructure"
+      ],
+      "preferredRegion": "North America & Europe",
+      "deadline": "2026-09-09T13:49:41.540Z",
+      "status": "Published",
+      "createdAt": "2026-08-09T13:49:41.540Z",
+      "_isProxy": true
+    },
+    {
+      "_id": "req_opportunity_03",
+      "id": "req_opportunity_03",
+      "investorId": "investor_profile_03",
+      "investorName": "Investor 3",
+      "organization": "VC Fund 3",
+      "title": "CleanTech Scaling Opportunity Fund",
+      "description": "Looking to lead Seed rounds for innovative CleanTech startups building high efficiency solutions.",
+      "industry": "CleanTech",
+      "budget": {
+        "min": 300000,
+        "max": 1500000,
+        "currency": "USD",
+        "_isProxy": true
+      },
+      "preferredStage": [
+        "MVP",
+        "Revenue"
+      ],
+      "requiredTechnologies": [
+        "React",
+        "Node.js",
+        "Cloud Infrastructure"
+      ],
+      "preferredRegion": "North America & Europe",
+      "deadline": "2026-09-10T13:49:41.543Z",
+      "status": "Published",
+      "createdAt": "2026-08-09T13:49:41.543Z",
+      "_isProxy": true
+    },
+    {
+      "_id": "req_opportunity_04",
+      "id": "req_opportunity_04",
+      "investorId": "investor_profile_04",
+      "investorName": "Investor 4",
+      "organization": "VC Fund 4",
+      "title": "Cybersecurity Scaling Opportunity Fund",
+      "description": "Looking to lead Seed rounds for innovative Cybersecurity startups building high efficiency solutions.",
+      "industry": "Cybersecurity",
+      "budget": {
+        "min": 300000,
+        "max": 1500000,
+        "currency": "USD",
+        "_isProxy": true
+      },
+      "preferredStage": [
+        "MVP",
+        "Revenue"
+      ],
+      "requiredTechnologies": [
+        "React",
+        "Node.js",
+        "Cloud Infrastructure"
+      ],
+      "preferredRegion": "North America & Europe",
+      "deadline": "2026-09-11T13:49:41.545Z",
+      "status": "Published",
+      "createdAt": "2026-08-09T13:49:41.545Z",
+      "_isProxy": true
+    },
+    {
+      "_id": "req_opportunity_05",
+      "id": "req_opportunity_05",
+      "investorId": "investor_profile_05",
+      "investorName": "Investor 5",
+      "organization": "VC Fund 5",
+      "title": "EdTech Scaling Opportunity Fund",
+      "description": "Looking to lead Seed rounds for innovative EdTech startups building high efficiency solutions.",
+      "industry": "EdTech",
+      "budget": {
+        "min": 300000,
+        "max": 1500000,
+        "currency": "USD",
+        "_isProxy": true
+      },
+      "preferredStage": [
+        "MVP",
+        "Revenue"
+      ],
+      "requiredTechnologies": [
+        "React",
+        "Node.js",
+        "Cloud Infrastructure"
+      ],
+      "preferredRegion": "North America & Europe",
+      "deadline": "2026-09-12T13:49:41.549Z",
+      "status": "Published",
+      "createdAt": "2026-08-09T13:49:41.549Z",
+      "_isProxy": true
+    },
+    {
+      "_id": "req_opportunity_06",
+      "id": "req_opportunity_06",
+      "investorId": "investor_profile_06",
+      "investorName": "Investor 6",
+      "organization": "VC Fund 6",
+      "title": "AI/ML Scaling Opportunity Fund",
+      "description": "Looking to lead Seed rounds for innovative AI/ML startups building high efficiency solutions.",
+      "industry": "AI/ML",
+      "budget": {
+        "min": 300000,
+        "max": 1500000,
+        "currency": "USD",
+        "_isProxy": true
+      },
+      "preferredStage": [
+        "MVP",
+        "Revenue"
+      ],
+      "requiredTechnologies": [
+        "React",
+        "Node.js",
+        "Cloud Infrastructure"
+      ],
+      "preferredRegion": "North America & Europe",
+      "deadline": "2026-09-13T13:49:41.552Z",
+      "status": "Published",
+      "createdAt": "2026-08-09T13:49:41.552Z",
+      "_isProxy": true
+    },
+    {
+      "_id": "req_opportunity_07",
+      "id": "req_opportunity_07",
+      "investorId": "investor_profile_07",
+      "investorName": "Investor 7",
+      "organization": "VC Fund 7",
+      "title": "SaaS Scaling Opportunity Fund",
+      "description": "Looking to lead Seed rounds for innovative SaaS startups building high efficiency solutions.",
+      "industry": "SaaS",
+      "budget": {
+        "min": 300000,
+        "max": 1500000,
+        "currency": "USD",
+        "_isProxy": true
+      },
+      "preferredStage": [
+        "MVP",
+        "Revenue"
+      ],
+      "requiredTechnologies": [
+        "React",
+        "Node.js",
+        "Cloud Infrastructure"
+      ],
+      "preferredRegion": "North America & Europe",
+      "deadline": "2026-09-14T13:49:41.554Z",
+      "status": "Published",
+      "createdAt": "2026-08-09T13:49:41.554Z",
+      "_isProxy": true
+    },
+    {
+      "_id": "req_opportunity_08",
+      "id": "req_opportunity_08",
+      "investorId": "investor_profile_08",
+      "investorName": "Investor 8",
+      "organization": "VC Fund 8",
+      "title": "ECommerce Scaling Opportunity Fund",
+      "description": "Looking to lead Seed rounds for innovative ECommerce startups building high efficiency solutions.",
+      "industry": "ECommerce",
+      "budget": {
+        "min": 300000,
+        "max": 1500000,
+        "currency": "USD",
+        "_isProxy": true
+      },
+      "preferredStage": [
+        "MVP",
+        "Revenue"
+      ],
+      "requiredTechnologies": [
+        "React",
+        "Node.js",
+        "Cloud Infrastructure"
+      ],
+      "preferredRegion": "North America & Europe",
+      "deadline": "2026-09-15T13:49:41.557Z",
+      "status": "Published",
+      "createdAt": "2026-08-09T13:49:41.557Z",
+      "_isProxy": true
+    },
+    {
+      "_id": "req_opportunity_09",
+      "id": "req_opportunity_09",
+      "investorId": "investor_profile_09",
+      "investorName": "Investor 9",
+      "organization": "VC Fund 9",
+      "title": "PropTech Scaling Opportunity Fund",
+      "description": "Looking to lead Seed rounds for innovative PropTech startups building high efficiency solutions.",
+      "industry": "PropTech",
+      "budget": {
+        "min": 300000,
+        "max": 1500000,
+        "currency": "USD",
+        "_isProxy": true
+      },
+      "preferredStage": [
+        "MVP",
+        "Revenue"
+      ],
+      "requiredTechnologies": [
+        "React",
+        "Node.js",
+        "Cloud Infrastructure"
+      ],
+      "preferredRegion": "North America & Europe",
+      "deadline": "2026-09-16T13:49:41.559Z",
+      "status": "Published",
+      "createdAt": "2026-08-09T13:49:41.559Z",
+      "_isProxy": true
+    },
+    {
+      "_id": "req_opportunity_010",
+      "id": "req_opportunity_010",
+      "investorId": "investor_profile_010",
+      "investorName": "Investor 10",
+      "organization": "VC Fund 10",
+      "title": "BioTech Scaling Opportunity Fund",
+      "description": "Looking to lead Seed rounds for innovative BioTech startups building high efficiency solutions.",
+      "industry": "BioTech",
+      "budget": {
+        "min": 300000,
+        "max": 1500000,
+        "currency": "USD",
+        "_isProxy": true
+      },
+      "preferredStage": [
+        "MVP",
+        "Revenue"
+      ],
+      "requiredTechnologies": [
+        "React",
+        "Node.js",
+        "Cloud Infrastructure"
+      ],
+      "preferredRegion": "North America & Europe",
+      "deadline": "2026-09-17T13:49:41.562Z",
+      "status": "Published",
+      "createdAt": "2026-08-09T13:49:41.562Z",
+      "_isProxy": true
+    },
+    {
+      "_id": "req_opportunity_011",
+      "id": "req_opportunity_011",
+      "investorId": "investor_profile_01",
+      "investorName": "Investor 1",
+      "organization": "VC Fund 1",
+      "title": "MedTech Scaling Opportunity Fund",
+      "description": "Looking to lead Seed rounds for innovative MedTech startups building high efficiency solutions.",
+      "industry": "MedTech",
+      "budget": {
+        "min": 300000,
+        "max": 1500000,
+        "currency": "USD",
+        "_isProxy": true
+      },
+      "preferredStage": [
+        "MVP",
+        "Revenue"
+      ],
+      "requiredTechnologies": [
+        "React",
+        "Node.js",
+        "Cloud Infrastructure"
+      ],
+      "preferredRegion": "North America & Europe",
+      "deadline": "2026-09-18T13:49:41.565Z",
+      "status": "Published",
+      "createdAt": "2026-08-09T13:49:41.565Z",
+      "_isProxy": true
+    },
+    {
+      "_id": "req_opportunity_012",
+      "id": "req_opportunity_012",
+      "investorId": "investor_profile_02",
+      "investorName": "Investor 2",
+      "organization": "VC Fund 2",
+      "title": "FinTech Scaling Opportunity Fund",
+      "description": "Looking to lead Seed rounds for innovative FinTech startups building high efficiency solutions.",
+      "industry": "FinTech",
+      "budget": {
+        "min": 300000,
+        "max": 1500000,
+        "currency": "USD",
+        "_isProxy": true
+      },
+      "preferredStage": [
+        "MVP",
+        "Revenue"
+      ],
+      "requiredTechnologies": [
+        "React",
+        "Node.js",
+        "Cloud Infrastructure"
+      ],
+      "preferredRegion": "North America & Europe",
+      "deadline": "2026-09-19T13:49:41.567Z",
+      "status": "Published",
+      "createdAt": "2026-08-09T13:49:41.567Z",
+      "_isProxy": true
+    },
+    {
+      "_id": "req_opportunity_013",
+      "id": "req_opportunity_013",
+      "investorId": "investor_profile_03",
+      "investorName": "Investor 3",
+      "organization": "VC Fund 3",
+      "title": "CleanTech Scaling Opportunity Fund",
+      "description": "Looking to lead Seed rounds for innovative CleanTech startups building high efficiency solutions.",
+      "industry": "CleanTech",
+      "budget": {
+        "min": 300000,
+        "max": 1500000,
+        "currency": "USD",
+        "_isProxy": true
+      },
+      "preferredStage": [
+        "MVP",
+        "Revenue"
+      ],
+      "requiredTechnologies": [
+        "React",
+        "Node.js",
+        "Cloud Infrastructure"
+      ],
+      "preferredRegion": "North America & Europe",
+      "deadline": "2026-09-20T13:49:41.570Z",
+      "status": "Published",
+      "createdAt": "2026-08-09T13:49:41.570Z",
+      "_isProxy": true
+    },
+    {
+      "_id": "req_opportunity_014",
+      "id": "req_opportunity_014",
+      "investorId": "investor_profile_04",
+      "investorName": "Investor 4",
+      "organization": "VC Fund 4",
+      "title": "Cybersecurity Scaling Opportunity Fund",
+      "description": "Looking to lead Seed rounds for innovative Cybersecurity startups building high efficiency solutions.",
+      "industry": "Cybersecurity",
+      "budget": {
+        "min": 300000,
+        "max": 1500000,
+        "currency": "USD",
+        "_isProxy": true
+      },
+      "preferredStage": [
+        "MVP",
+        "Revenue"
+      ],
+      "requiredTechnologies": [
+        "React",
+        "Node.js",
+        "Cloud Infrastructure"
+      ],
+      "preferredRegion": "North America & Europe",
+      "deadline": "2026-09-21T13:49:41.573Z",
+      "status": "Published",
+      "createdAt": "2026-08-09T13:49:41.573Z",
+      "_isProxy": true
+    },
+    {
+      "_id": "req_opportunity_015",
+      "id": "req_opportunity_015",
+      "investorId": "investor_profile_05",
+      "investorName": "Investor 5",
+      "organization": "VC Fund 5",
+      "title": "EdTech Scaling Opportunity Fund",
+      "description": "Looking to lead Seed rounds for innovative EdTech startups building high efficiency solutions.",
+      "industry": "EdTech",
+      "budget": {
+        "min": 300000,
+        "max": 1500000,
+        "currency": "USD",
+        "_isProxy": true
+      },
+      "preferredStage": [
+        "MVP",
+        "Revenue"
+      ],
+      "requiredTechnologies": [
+        "React",
+        "Node.js",
+        "Cloud Infrastructure"
+      ],
+      "preferredRegion": "North America & Europe",
+      "deadline": "2026-09-22T13:49:41.575Z",
+      "status": "Published",
+      "createdAt": "2026-08-09T13:49:41.575Z",
+      "_isProxy": true
+    },
+    {
+      "_id": "req_opportunity_016",
+      "id": "req_opportunity_016",
+      "investorId": "investor_profile_06",
+      "investorName": "Investor 6",
+      "organization": "VC Fund 6",
+      "title": "AI/ML Scaling Opportunity Fund",
+      "description": "Looking to lead Seed rounds for innovative AI/ML startups building high efficiency solutions.",
+      "industry": "AI/ML",
+      "budget": {
+        "min": 300000,
+        "max": 1500000,
+        "currency": "USD",
+        "_isProxy": true
+      },
+      "preferredStage": [
+        "MVP",
+        "Revenue"
+      ],
+      "requiredTechnologies": [
+        "React",
+        "Node.js",
+        "Cloud Infrastructure"
+      ],
+      "preferredRegion": "North America & Europe",
+      "deadline": "2026-09-23T13:49:41.579Z",
+      "status": "Published",
+      "createdAt": "2026-08-09T13:49:41.579Z",
+      "_isProxy": true
+    },
+    {
+      "_id": "req_opportunity_017",
+      "id": "req_opportunity_017",
+      "investorId": "investor_profile_07",
+      "investorName": "Investor 7",
+      "organization": "VC Fund 7",
+      "title": "SaaS Scaling Opportunity Fund",
+      "description": "Looking to lead Seed rounds for innovative SaaS startups building high efficiency solutions.",
+      "industry": "SaaS",
+      "budget": {
+        "min": 300000,
+        "max": 1500000,
+        "currency": "USD",
+        "_isProxy": true
+      },
+      "preferredStage": [
+        "MVP",
+        "Revenue"
+      ],
+      "requiredTechnologies": [
+        "React",
+        "Node.js",
+        "Cloud Infrastructure"
+      ],
+      "preferredRegion": "North America & Europe",
+      "deadline": "2026-09-24T13:49:41.581Z",
+      "status": "Published",
+      "createdAt": "2026-08-09T13:49:41.581Z",
+      "_isProxy": true
+    },
+    {
+      "_id": "req_opportunity_018",
+      "id": "req_opportunity_018",
+      "investorId": "investor_profile_08",
+      "investorName": "Investor 8",
+      "organization": "VC Fund 8",
+      "title": "ECommerce Scaling Opportunity Fund",
+      "description": "Looking to lead Seed rounds for innovative ECommerce startups building high efficiency solutions.",
+      "industry": "ECommerce",
+      "budget": {
+        "min": 300000,
+        "max": 1500000,
+        "currency": "USD",
+        "_isProxy": true
+      },
+      "preferredStage": [
+        "MVP",
+        "Revenue"
+      ],
+      "requiredTechnologies": [
+        "React",
+        "Node.js",
+        "Cloud Infrastructure"
+      ],
+      "preferredRegion": "North America & Europe",
+      "deadline": "2026-09-25T13:49:41.584Z",
+      "status": "Published",
+      "createdAt": "2026-08-09T13:49:41.584Z",
+      "_isProxy": true
+    }
+  ],
+  "applications": [
+    {
+      "_id": "app_dynamic_01",
+      "id": "app_dynamic_01",
+      "founderId": "user_founder_01",
+      "startupId": "startup_profile_01",
+      "investorId": "investor_profile_01",
+      "requirementId": "req_opportunity_01",
+      "status": "Shortlisted",
+      "aiCompatibilityScore": 92,
+      "matchReasoning": {
+        "reason": "Perfect industry alignment and requested funding size matches parameters.",
+        "matchingFactors": [
+          "Preferred industry match",
+          "Required technology matches active stack"
+        ],
+        "potentialConcerns": [
+          "Early-stage deployment risks"
+        ],
+        "_isProxy": true
+      },
+      "createdAt": "2026-08-09T13:49:41.587Z",
+      "_isProxy": true
+    }
+  ],
+  "aiReports": [],
+  "aiRoadmaps": [],
+  "notifications": [
+    {
+      "_id": "notif_01",
+      "userId": "user_founder_01",
+      "title": "Application Shortlisted! 🎉",
+      "description": "Horizon Capital VC shortlisted your startup for the MedTech Mandate.",
+      "type": "application",
+      "link": "/applications",
+      "read": false,
+      "id": "notif_01",
+      "createdAt": "2026-08-09T13:49:41.589Z",
+      "_isProxy": true
+    },
+    {
+      "_id": "notif_02",
+      "userId": "user_founder_01",
+      "title": "Funding Readiness Updated",
+      "description": "Your dynamic score updated based on latest profile additions.",
+      "type": "evaluation",
+      "link": "/dashboard",
+      "read": true,
+      "id": "notif_02",
+      "createdAt": "2026-08-09T13:49:41.589Z",
+      "_isProxy": true
+    }
+  ],
+  "_isProxy": true
+}
